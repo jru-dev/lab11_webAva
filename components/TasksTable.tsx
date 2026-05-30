@@ -53,7 +53,7 @@ export function TasksTable() {
     setFormData({ description: "", projectId: "", status: "pending", priority: "medium", userId: "", dateline: "" });
   };
   
-  const statusVariant = (s: string) => ({ pending: "outline", "in-progress": "secondary", completed: "default", review: "warning" }[s] || "outline");
+  const statusVariant = (s: string) => ({ pending: "outline", "in-progress": "secondary", completed: "default", review: "secondary" }[s] || "outline");
   const priorityVariant = (p: string) => ({ low: "outline", medium: "secondary", high: "default", urgent: "destructive" }[p] || "outline");
   
   const getProjectName = (id: string) => projects.find(p => p.id === id)?.name || id;
